@@ -1,0 +1,21 @@
+[
+  {"id":1,"title":"Red Horizon","year":2023,"genre":"Action","description":"A rogue pilot takes on a high-stakes mission above hostile skies.","poster":"https://picsum.photos/seed/1/800/1200"},
+  {"id":2,"title":"Midnight Run","year":2021,"genre":"Thriller","description":"A courier races through the city to deliver a mysterious package.","poster":"https://picsum.photos/seed/2/800/1200"},
+  {"id":3,"title":"Lost in Echo","year":2019,"genre":"Drama","description":"Two strangers connect after a strange radio transmission unearths old secrets.","poster":"https://picsum.photos/seed/3/800/1200"},
+  {"id":4,"title":"Parallel Seas","year":2020,"genre":"Sci-Fi","description":"A marine biologist discovers a rift that mirrors another world.","poster":"https://picsum.photos/seed/4/800/1200"},
+  {"id":5,"title":"Broken Compass","year":2018,"genre":"Adventure","description":"An explorer is forced to re-evaluate survival when equipment fails in the wild.","poster":"https://picsum.photos/seed/5/800/1200"},
+  {"id":6,"title":"Neon City","year":2024,"genre":"Cyberpunk","description":"A detective hunts for a missing scientist in an electric metropolis.","poster":"https://picsum.photos/seed/6/800/1200"},
+  {"id":7,"title":"White Noise","year":2017,"genre":"Horror","description":"A family moves to a quiet town where silence is the only warning.","poster":"https://picsum.photos/seed/7/800/1200"},
+  {"id":8,"title":"The Long Wait","year":2016,"genre":"Romance","description":"Two former lovers reconnect at a train station where time seems to stand still.","poster":"https://picsum.photos/seed/8/800/1200"},
+  {"id":9,"title":"Secret Orchard","year":2015,"genre":"Mystery","description":"A gardener uncovers a hidden grove that hides a century-old secret.","poster":"https://picsum.photos/seed/9/800/1200"},
+  {"id":10,"title":"Skyline 6","year":2022,"genre":"Action","description":"Six strangers must work together to survive the rooftop chase across a megacity.","poster":"https://picsum.photos/seed/10/800/1200"},
+  {"id":11,"title":"Glass Tower","year":2014,"genre":"Drama","description":"Ambitions rise and crack in a high-rise office where reputations are everything.","poster":"https://picsum.photos/seed/11/800/1200"},
+  {"id":12,"title":"Shadow Play","year":2013,"genre":"Noir","description":"A private eye uncovers a conspiracy written in the shadows of the city.","poster":"https://picsum.photos/seed/12/800/1200"},
+  {"id":13,"title":"Blue Hour","year":2012,"genre":"Indie","description":"A quiet story of unexpected friendship set in late summer.","poster":"https://picsum.photos/seed/13/800/1200"},
+  {"id":14,"title":"Echoes of You","year":2011,"genre":"Romance","description":"A composer searches for the melody that once united two hearts.","poster":"https://picsum.photos/seed/14/800/1200"},
+  {"id":15,"title":"Wired Souls","year":2010,"genre":"Sci-Fi","description":"When consciousness can be uploaded, what happens to regret?", "poster":"https://picsum.photos/seed/15/800/1200"},
+  {"id":16,"title":"Last Train","year":2009,"genre":"Thriller","description":"A commuter notices a pattern that suggests someone's trailing him.","poster":"https://picsum.photos/seed/16/800/1200"},
+  {"id":17,"title":"Cold Light","year":2008,"genre":"Documentary","description":"An intimate look at scientists working in polar research stations.","poster":"https://picsum.photos/seed/17/800/1200"},
+  {"id":18,"title":"Paper Planes","year":2007,"genre":"Family","description":"Two kids build a paper plane empire to save their clubhouse.","poster":"https://picsum.photos/seed/18/800/1200"}
+  ,{"id":19,"title":"Salaar","year":2025,"genre":"Action","description":"An unstoppable force meets an immovable will in this high-octane epic.","poster":"/src/data/prabhas.jpg"}
+]
